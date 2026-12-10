@@ -41,7 +41,6 @@
 .testimonial-content blockquote{margin:0;padding-left:16px;border-left:2px solid #d5a747;font:italic 17px/1.6 "Playfair Display",serif;color:#667080}
 .testimonial-swipe-hint{text-align:right;margin:12px 2px 0;font-size:9px;font-weight:700;letter-spacing:2px;color:#d8bd80}
 .testimonial-swipe-hint span{margin-left:10px;color:#fff;font-size:14px}
-@media(max-width:750px){
 
 /* MOBILE LAYOUT */
 @media (max-width:750px) {
