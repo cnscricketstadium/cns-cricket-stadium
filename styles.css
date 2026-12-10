@@ -58,7 +58,7 @@
   .testimonial-slide {
     flex: 0 0 88%;
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr !important;
     min-height: 0;
   }
 
