@@ -13,7 +13,7 @@
 .heritage-copy>p:not(.eyebrow){font-size:14px;color:#667080;margin:17px 0}
 .heritage-copy strong{color:#14243a}
 .heritage-signoff{display:inline-block;margin-top:14px;padding-top:14px;border-top:2px solid #d1a044;color:#8b682d;font-size:9px;font-weight:700;letter-spacing:1.8px}
-@media(max-width:650px){.heritage-section{grid-template-columns:1fr;padding:72px 7%;gap:38px}.heritage-photo-wrap{max-width:420px;margin:auto}.heritage-copy h2{font-size:42px}}
+@media(max-width:650px), (hover:none) and (pointer:coarse){.heritage-section{grid-template-columns:1fr;padding:72px 7%;gap:38px}.heritage-photo-wrap{max-width:420px;margin:auto}.heritage-copy h2{font-size:42px}}
 
 /* CNS family profiles */
 .people-section{padding:100px 10%;background:#fff}
@@ -25,4 +25,20 @@
 .person-copy h3{font:700 20px "Playfair Display",serif;color:#10223a;margin:8px 0 10px}
 .person-copy p{font-size:12px;line-height:1.7;color:#657181;margin:0}
 @media(max-width:950px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.people-section{padding:72px 7%}.people-grid{grid-template-columns:1fr 1fr;gap:12px}.person-card>img{height:210px}.person-copy{padding:15px 12px}.person-copy h3{font-size:17px}.person-copy p{font-size:11px}}
+@media(max-width:650px), (hover:none) and (pointer:coarse){.people-section{padding:72px 7%}.people-grid{grid-template-columns:1fr 1fr;gap:12px}.person-card>img{height:210px}.person-copy{padding:15px 12px}.person-copy h3{font-size:17px}.person-copy p{font-size:11px}}
+
+
+/* CNS athlete testimonials – swipe carousel */
+.testimonials-section{padding:100px 10%;background:linear-gradient(120deg,#071a33,#102d4b);color:#fff;overflow:hidden}
+.testimonials-section .section-heading{margin-bottom:34px}
+.testimonial-carousel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#d5a747 #193451}
+.testimonial-slide{flex:0 0 min(760px,85%);min-height:300px;display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:#fff;color:#10223a;border:1px solid #d5a747;scroll-snap-align:start}
+.testimonial-photo-placeholder{min-height:300px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#e8e0d1,#c9c0b0);color:#766b59;font-size:10px;font-weight:700;letter-spacing:2px}
+.testimonial-content{padding:38px 34px;display:flex;flex-direction:column;justify-content:center}
+.testimonial-kicker{font-size:9px;font-weight:700;letter-spacing:2px;color:#a17a35}
+.testimonial-content h3{font:700 27px "Playfair Display",serif;margin:12px 0 4px;color:#10223a}
+.testimonial-sport{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#a5221d;margin:0 0 22px}
+.testimonial-content blockquote{margin:0;padding-left:16px;border-left:2px solid #d5a747;font:italic 17px/1.6 "Playfair Display",serif;color:#667080}
+.testimonial-swipe-hint{text-align:right;margin:12px 2px 0;font-size:9px;font-weight:700;letter-spacing:2px;color:#d8bd80}
+.testimonial-swipe-hint span{margin-left:10px;color:#fff;font-size:14px}
+@media(max-width:650px), (hover:none) and (pointer:coarse){.testimonials-section{padding:72px 7%}.testimonial-slide{flex-basis:88%;grid-template-columns:1fr;min-height:0}.testimonial-photo-placeholder{min-height:210px;max-height:210px}.testimonial-content{padding:22px 20px}.testimonial-content h3{font-size:22px}.testimonial-content blockquote{font-size:15px}.testimonial-swipe-hint{text-align:center}}
