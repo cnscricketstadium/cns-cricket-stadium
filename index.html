@@ -90,14 +90,18 @@
 
     <section class="booking-section" id="booking">
       <div class="booking-copy"><p class="eyebrow">LET'S TALK CRICKET</p><h2>Plan your next<br><em>innings at CNS.</em></h2><p>For ground-use enquiries, match-related questions or event information, send us a message.</p><div class="booking-detail"><span>⌖</span> Village Jatpura, Pilkhuwa,<br>District Hapur, Uttar Pradesh</div></div>
-      <form class="booking-form" id="enquiry-form">
-        <h3>Enquiry form</h3><p class="form-intro">Share a few details and we’ll be ready to hear from you.</p>
+      <form class="booking-form" id="enquiry-form" action="https://formsubmit.co/cns.cricketstadium@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New enquiry – CNS Cricket Stadium">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <h3>Enquiry form</h3><p class="form-intro">Share a few details and we'll be ready to hear from you.</p>
         <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
         <label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" placeholder="Enter your mobile number" required>
-        <label for="type">What is your enquiry about?</label><select id="type" name="type"><option>Ground / booking enquiry</option><option>Match or tournament</option><option>Event information</option><option>General enquiry</option></select>
-        <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us a little more..."></textarea>
-        <button class="btn btn-gold submit-btn" type="submit">Prepare enquiry <span>→</span></button>
-        <p class="form-status" id="form-status" role="status">This enquiry form needs the stadium’s official email or WhatsApp number to send messages. No information is transmitted from this demo.</p>
+        <label for="visitor-email">Your email (optional)</label><input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address">
+        <label for="type">What is your enquiry about?</label><select id="type" name="enquiry_type"><option>Ground / booking enquiry</option><option>Match or tournament</option><option>Event information</option><option>General enquiry</option></select>
+        <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us a little more..." required></textarea>
+        <button class="btn btn-gold submit-btn" type="submit">Send enquiry <span>→</span></button>
+        <p class="form-status" id="form-status" role="status">Your enquiry will be sent securely to the CNS stadium email via FormSubmit. You may be redirected to a confirmation page after sending.</p>
       </form>
     </section>
 

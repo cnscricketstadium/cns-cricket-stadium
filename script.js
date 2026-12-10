@@ -31,9 +31,5 @@ lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbo
 lightbox.addEventListener("click", event => { if (event.target === lightbox) closeLightbox(); });
 document.addEventListener("keydown", event => { if (event.key === "Escape") closeLightbox(); });
 
-document.getElementById("enquiry-form").addEventListener("submit", event => {
-  event.preventDefault();
-  const status = document.getElementById("form-status");
-  status.textContent = "Thanks for preparing your enquiry. The form is currently a front-end preview and does not send or store your details. Add the stadium's official email or WhatsApp number in the site configuration before publishing enquiries.";
-  status.classList.add("form-notice");
-});
+// The enquiry form uses a hosted email form endpoint (FormSubmit).
+// Do not prevent the browser's normal POST submission here.
