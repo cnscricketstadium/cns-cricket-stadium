@@ -41,8 +41,8 @@
 .testimonial-content blockquote{margin:0;padding-left:16px;border-left:2px solid #d5a747;font:italic 17px/1.6 "Playfair Display",serif;color:#667080}
 .testimonial-swipe-hint{text-align:right;margin:12px 2px 0;font-size:9px;font-weight:700;letter-spacing:2px;color:#d8bd80}
 .testimonial-swipe-hint span{margin-left:10px;color:#fff;font-size:14px}
-@media(max-width:650px){
-@media (min-width:651px) and (max-width:1100px){
+@media(max-width:750px){
+@media (min-width:751px) and (max-width:1100px){
   .testimonials-section{
     display:block!important;
     background:linear-gradient(120deg,#071a33,#102d4b)!important;
