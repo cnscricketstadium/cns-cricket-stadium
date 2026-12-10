@@ -55,33 +55,35 @@
     scroll-snap-type: x mandatory;
   }
 
-  .testimonial-slide {
-    flex: 0 0 88%;
-    display: grid;
-    grid-template-columns: 1fr !important;
-    min-height: 0;
-  }
+ .testimonial-slide {
+  flex: 0 0 88% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 0 !important;
+}
 
-  .testimonial-photo-placeholder {
-    min-height: 300px;
-    max-height: 300px;
-  }
+.testimonial-photo-placeholder {
+  width: 100% !important;
+  min-height: 210px !important;
+  max-height: 210px !important;
+  flex: none !important;
+}
 
-  .testimonial-content {
-    padding: 22px 20px;
-  }
+.testimonial-content {
+  padding: 22px 20px !important;
+}
 
-  .testimonial-content h3 {
-    font-size: 22px;
-  }
+.testimonial-content h3 {
+  font-size: 22px !important;
+}
 
-  .testimonial-content blockquote {
-    font-size: 15px;
-  }
+.testimonial-content blockquote {
+  font-size: 15px !important;
+}
 
-  .testimonial-swipe-hint {
-    text-align: center;
-  }
+.testimonial-swipe-hint {
+  text-align: center !important;
+}
 }
 
 /* IPAD LAYOUT */
