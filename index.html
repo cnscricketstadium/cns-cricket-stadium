@@ -20,7 +20,7 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="#about">About</a><a href="#events">Matches & Events</a><a href="#gallery">Gallery</a><a href="#news">News</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#heritage">Our Legacy</a><a href="#people">Our People</a><a href="#events">Matches & Events</a><a href="#gallery">Gallery</a><a href="#news">News</a><a href="#contact">Contact</a>
       <a class="nav-cta" href="#booking">Enquire / Book</a>
     </nav>
   </header>
@@ -52,6 +52,31 @@
         <p>CNS stands for <strong>Chaudhary Nawab Singh Cricket Stadium</strong>, located in Village Jatpura, Pilkhuwa, District Hapur, Uttar Pradesh.</p>
         <p>The stadium carries a name that celebrates family legacy and a shared love for cricket. It is envisioned as a place where players, supporters and the local community can come together through the game.</p>
         <div class="legacy-rule"></div><p class="legacy-line">A legacy remembered. A new innings begins.</p>
+      </div>
+    </section>
+
+    <section class="heritage-section" id="heritage">
+      <div class="heritage-photo-wrap">
+        <img src="chaudhary-nawab-singh.jpg" alt="Portrait of Late Chaudhary Nawab Singh">
+        <span class="heritage-photo-caption">LATE CHAUDHARY NAWAB SINGH</span>
+      </div>
+      <div class="heritage-copy">
+        <p class="eyebrow dark">THE STORY BEHIND THE NAME</p>
+        <h2>A legacy that<br><em>lives on.</em></h2>
+        <p>Every name carries a story. Ours carries a legacy.</p>
+        <p>Late Chaudhary Nawab Singh was a respected and renowned personality in his area. A farmer by profession and a mechanic engineer by skill, he was known for his hard work, practical knowledge and the respect he earned.</p>
+        <p>His grandson, <strong>Shri Punit Teotia</strong>, established CNS – Chaudhary Nawab Singh Cricket Stadium in his honour. Naming the stadium after him is a heartfelt tribute to our roots, an expression of gratitude, and a promise to carry his name and legacy forward for generations to come.</p>
+        <div class="heritage-signoff">ROOTED IN LEGACY. BUILT FOR GENERATIONS.</div>
+      </div>
+    </section>
+
+    <section class="people-section" id="people">
+      <div class="section-heading"><div><p class="eyebrow dark">THE FAMILY BEHIND CNS</p><h2>The people behind <em>the vision.</em></h2></div><p>A family story shaped by sporting spirit,<br>hard work and a commitment to community.</p></div>
+      <div class="people-grid">
+        <article class="person-card"><img src="chaudhary-nawab-singh.jpg" alt="Late Chaudhary Nawab Singh"><div class="person-copy"><span class="person-role">THE LEGACY</span><h3>Late Chaudhary Nawab Singh</h3><p>A respected farmer and mechanic engineer, remembered for his hard work, practical knowledge and the respect he earned in the area.</p></div></article>
+        <article class="person-card"><img src="punit-teotia.jpg" alt="Shri Punit Teotia"><div class="person-copy"><span class="person-role">FOUNDER & OWNER</span><h3>Shri Punit Teotia</h3><p>A former professional Kabaddi and Powerlifting player who represented Dabang Delhi in the 2013 Pro Kabaddi League and represented India in powerlifting championships. Now a coach, he built CNS to bring sporting facilities closer to aspiring athletes.</p></div></article>
+        <article class="person-card"><img src="satendra-singh.jpg" alt="Shri Satendra Singh"><div class="person-copy"><span class="person-role">THE INSPIRATION</span><h3>Shri Satendra Singh</h3><p>A renowned weightlifter, fondly known as “Pahalwan Ji” in the area. His hardworking and inspiring nature is part of the family's sporting spirit.</p></div></article>
+        <article class="person-card"><img src="pulkit-teotia.jpg" alt="Late Shri Pulkit Teotia"><div class="person-copy"><span class="person-role">WORLD CHAMPION</span><h3>Late Shri Pulkit Teotia</h3><p>An Indian powerlifting world champion who won gold at the 2004 IPF World Sub-Juniors & Juniors Championships and silver in the 2009 Junior category. He passed away in April 2022; his achievements remain an enduring inspiration.</p></div></article>
       </div>
     </section>
 
@@ -97,10 +122,9 @@
         <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
         <label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" placeholder="Enter your mobile number" required>
         <label for="visitor-email">Your email (optional)</label><input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address">
-        <label for="type">What is your enquiry about?</label><select id="type" name="enquiry_type"><option>Ground / booking enquiry</option><option>Match or tournament</option><option>Event information</option><option>General enquiry</option></select>
-        <label for="preferred-date">Preferred Date</label>
-        <input type="date" id="preferred-date" name="preferred_date">
-        <label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us a little more..." required></textarea>
+        <label for="type">What would you like to book?</label><select id="type" name="booking_type" required><option value="Ground Booking">Ground Booking</option><option value="Tournament Booking">Tournament Booking</option><option value="Match Booking">Match Booking</option><option value="Practice Sessions">Practice Sessions</option><option value="General Enquiry">General Enquiry</option></select>
+        <label for="preferred-date">Preferred date</label><input id="preferred-date" name="preferred_date" type="date">
+        <label for="message">Message / booking requirements</label><textarea id="message" name="message" rows="3" placeholder="Tell us the date, timing, number of players or any other requirements..." required></textarea>
         <button class="btn btn-gold submit-btn" type="submit">Send enquiry <span>→</span></button>
         <p class="form-status" id="form-status" role="status">Your enquiry will be sent securely to the CNS stadium email via Formspree. Please wait for the confirmation page after submitting.</p>
       </form>
