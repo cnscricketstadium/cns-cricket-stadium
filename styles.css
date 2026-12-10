@@ -118,3 +118,17 @@
     min-height: 280px !important;
   }
 }
+@media (max-width:750px) {
+  .testimonials-section .testimonial-carousel .testimonial-slide {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    flex: 0 0 88% !important;
+  }
+
+  .testimonials-section .testimonial-photo-placeholder {
+    width: 100% !important;
+    height: 210px !important;
+    min-height: 210px !important;
+    max-height: 210px !important;
+  }
+}
