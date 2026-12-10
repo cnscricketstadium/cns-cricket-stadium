@@ -42,30 +42,78 @@
 .testimonial-swipe-hint{text-align:right;margin:12px 2px 0;font-size:9px;font-weight:700;letter-spacing:2px;color:#d8bd80}
 .testimonial-swipe-hint span{margin-left:10px;color:#fff;font-size:14px}
 @media(max-width:750px){
-@media (min-width:751px) and (max-width:1100px){
-  .testimonials-section{
-    display:block!important;
-    background:linear-gradient(120deg,#071a33,#102d4b)!important;
-    color:#fff!important;
-    padding:75px 6%!important;
+
+/* MOBILE LAYOUT */
+@media (max-width:750px) {
+  .testimonials-section {
+    padding: 72px 7%;
   }
-  .testimonials-section .section-heading{
-    display:flex!important;
-    margin-bottom:30px;
+
+  .testimonial-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
   }
-  .testimonial-carousel{
-    display:flex!important;
-    overflow-x:auto!important;
-    gap:20px;
+
+  .testimonial-slide {
+    flex: 0 0 88%;
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 0;
   }
-  .testimonial-slide{
-    flex:0 0 85%!important;
-    display:grid!important;
-    grid-template-columns:.85fr 1.15fr!important;
-    background:#fff!important;
-    border:1px solid #d5a747!important;
+
+  .testimonial-photo-placeholder {
+    min-height: 300px;
+    max-height: 300px;
   }
-  .testimonial-photo-placeholder{
-    min-height:280px!important;
+
+  .testimonial-content {
+    padding: 22px 20px;
+  }
+
+  .testimonial-content h3 {
+    font-size: 22px;
+  }
+
+  .testimonial-content blockquote {
+    font-size: 15px;
+  }
+
+  .testimonial-swipe-hint {
+    text-align: center;
+  }
+}
+
+/* IPAD LAYOUT */
+@media (min-width:751px) and (max-width:1100px) {
+  .testimonials-section {
+    display: block !important;
+    background: linear-gradient(120deg,#071a33,#102d4b) !important;
+    color: #fff !important;
+    padding: 75px 6% !important;
+  }
+
+  .testimonials-section .section-heading {
+    display: flex !important;
+    margin-bottom: 30px;
+  }
+
+  .testimonial-carousel {
+    display: flex !important;
+    overflow-x: auto !important;
+    gap: 20px;
+  }
+
+  .testimonial-slide {
+    flex: 0 0 85% !important;
+    display: grid !important;
+    grid-template-columns: .85fr 1.15fr !important;
+    background: #fff !important;
+    border: 1px solid #d5a747 !important;
+  }
+
+  .testimonial-photo-placeholder {
+    min-height: 280px !important;
   }
 }
